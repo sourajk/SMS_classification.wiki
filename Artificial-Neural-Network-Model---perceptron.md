@@ -14,4 +14,4 @@ Testing:
 1. The trained machine is then run for test data set.
 2. if a word is classified to the wrong class, the back propagation method is used to reduce the weight of the word, and classify the word again.
 
-The ANN resulted in an accuracy of: 87.58% 
+The ANN resulted in an accuracy of: 84.22%
