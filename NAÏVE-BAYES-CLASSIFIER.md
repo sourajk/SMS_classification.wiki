@@ -18,3 +18,6 @@ Algorithm used to find the likeliness of a SMS falling in one of the four catego
 4. Compute probability of SMS being in a given category p(x|j)=pj*(product of likelinessij for every word j).
 
 5. The category with the highest probability is chosen as the predicted category.
+
+
+Result : 87.58% accuracy.
